@@ -1,0 +1,161 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Slayed By Hademide</title>
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <img src="/images/logo (3).jpeg" alt="Slayed By Hademide logo">
+
+            <nav class="navbar">
+                <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#products">Categories</a></li>
+             <li><a href="#contact">Contact Us</a></li>
+              <li><a href="#products">Shop All</a></li>
+                    </ul>
+                </nav>
+                <div class="cart">
+                    <a href="#cart" arial-label="View cart">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span id="cartCount">0</span>
+                    </a>
+                </div>
+                </div>
+            </header>
+
+
+                <main>
+                    <!-- Hero section -->
+                    <section class="hero">
+    <div class="container hero-content">
+      <span class="hero-tag">ELEVATE YOUR CROWN</span>
+      <h1>Luxury Custom Wigs Crafted To Perfection</h1>
+      <p>Beauty & fashion to slay every day. Double-drawn, pre-plucked HD lace frontals with glass-like luster.</p>
+      <a href="#products" class="btn btn-gold">Shop Collection</a>
+    </div>
+  </section>
+
+
+
+<!-- Product Display Section -->
+ <section class="products-section" id="products">
+
+    <div class="products-heading">
+        <h2>Our Luxury Collection</h2>
+        <p>Find the perfect hair to complement your beauty.</p>
+    </div>
+
+
+    <div class="container">
+      <div class="category-pills" id="categoryPills">
+        <button class="cat-pill active" data-cat="all">All Wigs</button>
+        <button class="cat-pill" data-cat="Bone Straight">Bone Straight</button>
+        <button class="cat-pill" data-cat="Deep Waves">Deep Waves</button>
+        <button class="cat-pill" data-cat="Pixie Curls">Pixie Curls</button>
+        <button class="cat-pill" data-cat="Bobs & Short">Bobs & Short</button>
+        <button class="cat-pill" data-cat="Affordable Collections ">Affordable Collections</button>
+        
+      </div>
+      <div class="container controls-wrapper">
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Search wigs by name or texture..." />
+      </div>
+      <div class="filter-group">
+        <select id="textureFilter">
+          <option value="all">All Textures</option>
+          <option value="Bone Straight">Bone Straight</option>
+          <option value="Body Wave">Body Wave</option>
+          <option value="Deep Wave">Deep Wave</option>
+          <option value="Water Wave">Water Wave</option>
+          <option value="Kinky Curly">Kinky Curly</option>
+          <option value="Pixie Curl">Pixie Curl</option>
+          </select>
+
+          <select id="sortFilter">
+          <option value="featured">Featured</option>
+          <option value="price-asc">Price: Low to High</option>
+          <option value="price-desc">Price: High to Low</option>
+          <option value="rating">Highest Rated</option>
+        </select>
+    </div>
+    <div class="product-grid" id="productContainer">
+        <!-- product will be added using javaScript -->
+    </div>
+ </section>
+ 
+
+ <!-- Shopping Cart Section --> 
+   <section class="cart-section" id="cart">
+
+    <div class="cart-heading">
+        <h2>Your Shopping Cart</h2>
+        <p>Review your selected items</p>
+    </div>
+
+    <div class="cart-items" id="cartItems">
+         <!-- Cart items will be displayed using javaScript --> 
+     </div>
+
+    <div class="cart-summary">
+        <h3>Order Summary</h3>
+
+        <p>
+            Total: 
+            <span id="cartTotal">#0</span>
+        </p>
+        <button type="button" id="clearCartBtn">Clear Cart</button>
+        <button type="button" id="checkoutBtn">Proceed to Checkout</button>
+    </div>
+  </section> 
+  
+  </main>
+
+<!-- Footer -->
+ <footer id="contact" class="footer">
+ 
+    <div class="container footer-grid">
+      <!-- Column 1: Brand -->
+     <div class="footer-col">
+        <h2>Slayed By Hademide</h2>
+        <p>luxury wigs. Beautifully yours.</p>
+    </div> 
+    <!-- Column 2: Social Media -->
+    <div class="footer-col">
+        <h3>Connect With Us</h3>
+        <div class="social-links">
+            <a href="https://instagram.com">Instagram: @slayed_by_hademide</a>
+          <a href="https://tiktok.com">TikTok: @slayedbyhademide01</a>
+          <a href="https://facebook.com">Facebook: @slayed_by_hademide</a>
+          <a href="https://wa.me/2349037230814">Whatsapp: 09037230814</a>
+          <a href="mailto:slayedbyhademide@gmail.com">slayedbyhademide@gmail.com</a>
+    </div>
+    </div> 
+
+    <!-- Customer Care -->
+     <div class="footer-col"> 
+        <h3>Customer Care</h3>
+        <p>Contact: +234 913 059 1002</p>
+        <p>Delivery: Nationwide across Nigeria</p>
+    </div>
+    
+    
+    <div class="footer-bottom">
+    <p>&copy; 2026 Slayed By Hademide. All rights reserved.</p>
+    </div>
+    
+
+</footer>
+  
+   <script src="main.js" ></script>
+   
+</body>
+</html>      
+
+
