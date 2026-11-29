@@ -734,7 +734,32 @@ height: 100%;
 
 @media (max-width: 480px) {
   .product-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat (2,1fr);
+    gap: 12px;
+  }
+  .products-section{
+    padding: 40px 4%;
+  }.product-info{
+    padding: 12px;
+  }
+  .product-texture{
+    font-size: 10px;
+  }
+  .product-name{
+    font-size: 14px;
+    margin-bottom: 8px;
+  }
+  .product-rating{
+    font-size: 12px;
+    margin-bottom: 6px;
+  }
+  .product-price{
+    font-size: 15px;
+    margin-bottom: 10px;
+  }
+  .add-to-cart{
+    padding: 10px 6px;
+    font-size: 13px;
   }
   .filter-group,
   .filter-group select {
